@@ -1,0 +1,7 @@
+CONFIDENTIAL - TRAINING SAMPLE
+
+Company: Example Company
+Document: Internal Business Information
+Classification: Confidential
+Purpose: Digital Forensics Training
+Status: Synthetic Evidence - Not Real Data
