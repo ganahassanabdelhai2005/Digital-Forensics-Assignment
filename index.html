@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Digital Forensics Portfolio – Ganah Hassan Abdelhai</title>
+<meta name="description" content="Digital Forensics coursework portfolio: four activities with write-ups, reports and presentations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef2f5;--panel:#fff;--ink:#14212e;--muted:#51606e;--line:#cfd8df;--accent:#0b6f78;--accent-ink:#fff;--tag:#fff8e6;--tag-line:#d9c48a;
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#0f1a24;--panel:#16232f;--ink:#e7eef4;--muted:#9fb0bf;--line:#2b3a47;--accent:#4fc3cc;--accent-ink:#06222a;--tag:#1d2b38;--tag-line:#4a5d6d}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 var(--sans);padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accent-ink);padding:.5rem 1rem}
+.skip:focus{left:0;z-index:20}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:1.25rem;align-items:center;overflow-x:auto;padding-top:.75rem;padding-bottom:.75rem;white-space:nowrap}
+nav strong{font-family:var(--serif);font-size:1.05rem;margin-right:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500}
+nav a:hover{color:var(--ink);text-decoration:underline}
+header.hero{padding:3.5rem 0 3rem}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2.5rem;align-items:center}
+h1{font:600 clamp(2.2rem,5.4vw,3.6rem)/1.08 var(--serif);letter-spacing:-.015em;margin:0 0 1.1rem}
+.lede{font-size:1.1rem;color:var(--muted);max-width:34rem;margin:0}
+.tag{position:relative;background:var(--tag);border:1.5px solid var(--tag-line);border-radius:10px 10px 14px 14px;padding:3rem 1.5rem 1.4rem;transform:rotate(1.4deg)}
+.tag::before{content:"";position:absolute;top:.95rem;left:50%;width:1.1rem;height:1.1rem;margin-left:-.55rem;border:1.5px solid var(--tag-line);border-radius:50%;background:var(--paper)}
+.tag h2{font:600 1.15rem/1.2 var(--serif);margin:0 0 .9rem;text-align:center}
+.tag dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.45rem 1rem;font-size:.95rem}
+.tag dt{color:var(--muted)} .tag dd{margin:0;font-weight:600}
+section.blk{padding:2.25rem 0;border-top:1px solid var(--line)}
+section.blk .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem}
+.side{align-self:start;position:sticky;top:5rem}
+.side h2{font:600 1.55rem/1.2 var(--serif);margin:0 0 .4rem}
+.side .no{font-weight:500;font-size:.95rem;color:var(--accent);margin:0 0 .35rem}
+.side .focus{color:var(--muted);margin:0}
+.body h3{font:600 1.05rem/1.3 var(--sans);margin:1.6rem 0 .55rem}
+.body h3:first-child{margin-top:0}
+.body p{margin:0 0 .9rem;max-width:44rem}
+.body ol,.body ul.pts{margin:0 0 .5rem;padding-left:1.3rem;max-width:44rem}
+.body li{margin:.3rem 0}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .8rem;border-bottom:1px solid var(--line)}
+th{background:color-mix(in srgb,var(--ink) 7%,var(--panel));font-weight:600}
+td:first-child{font-weight:600;min-width:9rem}
+.scroll{overflow-x:auto}
+ul.files{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+ul.files li{display:flex;gap:.9rem;align-items:center;padding:.7rem .95rem;margin:0}
+ul.files li+li{border-top:1px solid var(--line)}
+.ext{flex:none;min-width:3.4rem;text-align:center;font:600 .78rem var(--sans);border-radius:4px;padding:.2rem .4rem;background:var(--ink);color:var(--paper)}
+.ext.pdf{background:var(--accent);color:var(--accent-ink)}
+ul.files a{overflow-wrap:anywhere;font-weight:500}
+.act-note{color:var(--muted);font-size:.9rem;margin:.6rem 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none;margin:0 0 1rem}
+.chips li{margin:0;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:.25rem .8rem;font-size:.92rem}
+.refs li{margin:.45rem 0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:1.75rem 0 2.5rem;color:var(--muted);font-size:.92rem}
+@media (max-width:760px){.hero .wrap,section.blk .wrap{grid-template-columns:minmax(0,1fr)}.body,.side{min-width:0}.tag{transform:none}.side{position:static}td:first-child{min-width:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Sections"><div class="wrap">
+<strong>Digital Forensics Portfolio</strong>
+<a href="#about">About</a><a href="#activity-1">Activity 1</a><a href="#activity-2">Activity 2</a><a href="#activity-3">Activity 3</a><a href="#activity-4">Activity 4</a><a href="#sources">Sources</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<h1>Digital Forensics coursework, in four activities</h1>
+<p class="lede">A workforce analysis, a disk-examination lab, an advertising-screen incident investigation and a media sanitization study. Each one has a write-up here and its full report in the files below.</p>
+</div>
+<aside class="tag" aria-label="Student details"><h2>Student record</h2><dl>
+<dt>Student</dt><dd>Ganah Hassan Abdelhai</dd><dt>ID</dt><dd>235120</dd><dt>Course</dt><dd>Digital Forensics</dd>
+<dt>Instructor</dt><dd>Dr. Ali Allam</dd><dt>Faculty</dt><dd>Artificial Intelligence, Cybersecurity Department</dd>
+</dl></aside>
+</div></header>
+
+<main id="main">
+<section class="blk" id="about"><div class="wrap">
+<div class="side"><h2>About this portfolio</h2><p class="focus">How the four activities fit together</p></div>
+<div class="body">
+<p>The four activities cover the whole life of digital evidence: the people who work with it (NICE roles), the lab where it is examined, a real incident where it has to be found and protected, and the end of its life when storage media is sanitized.</p>
+<p>One rule runs through all of them: say what is verified, label what is assumed, and never claim more than the evidence supports. Where a source could not confirm something, the report says so instead of filling the gap.</p>
+<h3>Tools and standards used</h3>
+<ul class="chips"><li>NICE Framework (NIST SP 800-181)</li><li>NICCS work role pages</li><li>Autopsy 4.23.1</li><li>Windows PowerShell Get-FileHash</li><li>NIST SP 800-88 Rev. 2</li><li>NIST SP 800-86</li><li>RFC 3227</li><li>ISO/IEC 27037</li><li>IEEE Std 2883-2022</li></ul>
+<h3>Skills shown across the activities</h3>
+<div class="scroll"><table><thead><tr><th scope="col">Skill</th><th scope="col">Where it appears</th></tr></thead><tbody><tr><td>Evidence integrity and hashing</td><td>Activity 2 (SHA-256 check) and Activity 3 (hashed source copies, chain of custody)</td></tr><tr><td>Framework and standards analysis</td><td>Activity 1 (NICE) and Activity 4 (NIST SP 800-88 Rev. 2)</td></tr><tr><td>Forensic tool use</td><td>Activity 2 (Autopsy 4.23.1, PowerShell Get-FileHash)</td></tr><tr><td>Source evaluation and timelines</td><td>Activity 3</td></tr><tr><td>Risk-based decision making</td><td>Activity 4</td></tr><tr><td>Technical reporting</td><td>All four activities</td></tr></tbody></table></div>
+</div></div></section>
+</main>
+
+<section class="blk" id="sources"><div class="wrap">
+<div class="side"><h2>Sources</h2><p class="focus">Standards, documentation and reporting used</p></div>
+<div class="body"><ul class="pts refs">
+<li><a href="https://www.nist.gov/itl/applied-cybersecurity/nice">NIST – NICE Framework</a></li>
+<li><a href="https://niccs.cisa.gov/tools/nice-framework/work-role/digital-forensics">NICCS – Digital Forensics work role</a>, <a href="https://niccs.cisa.gov/tools/nice-framework/work-role/digital-evidence-analysis">Digital Evidence Analysis</a> and <a href="https://niccs.cisa.gov/tools/nice-framework/work-role/incident-response">Incident Response</a></li>
+<li><a href="https://doi.org/10.6028/NIST.SP.800-88r2">NIST SP 800-88 Rev. 2 – Guidelines for Media Sanitization</a> and the <a href="https://www.nist.gov/news-events/news/2025/09/guidelines-media-sanitization-nist-publishes-sp-800-88r2">NIST announcement</a> (26 September 2025)</li>
+<li><a href="https://csrc.nist.gov/">NIST Computer Security Resource Center</a> – SP 800-86, forensics in incident response</li>
+<li><a href="https://standards.ieee.org/standard/2883-2022.html">IEEE Std 2883-2022 – Standard for Sanitizing Storage</a></li>
+<li><a href="https://www.autopsy.com/">Autopsy</a> and <a href="https://www.sleuthkit.org/">The Sleuth Kit</a></li>
+<li><a href="https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=581254">Ahram Online – Giza billboard hack traced to a breach affecting several countries</a></li>
+<li><a href="https://www.ctvnews.ca/world/article/egyptian-highway-billboard-hacked-to-show-porn/">CNN, via CTV News – Egyptian highway billboard hacked</a></li>
+<li><a href="https://gulfnews.com/world/mena/hackers-broadcast-pornographic-footage-on-highway-billboard-1.500730781">Gulf News – Highway billboard incident</a></li>
+<li><a href="https://www.malwarebytes.com/blog/bugs/2026/11/hackers-put-porn-on-public-billboards-and-claim-it-was-far-too-easy">Malwarebytes – Analysis of the billboard attacks</a></li>
+</ul><p class="act-note">The full source register for Activity 3 (14 sources, with reliability ratings) is in its report.</p></div>
+</div></section>
+
+<footer><div class="wrap">Prepared by Ganah Hassan Abdelhai (235120) for Digital Forensics, Faculty of Artificial Intelligence. Academic coursework, not casework.</div></footer>
+
+<script>
+const ACTIVITIES = [
+{ n:1, folder:"Activity-1-NICE-Framework", title:"NICE Framework workforce analysis", focus:"Professional roles and competencies",
+ sum:"This activity asks who does digital forensic work and what they need to know. I used the NICE Workforce Framework to find the relevant work roles, took their task, knowledge and skill statements from the official NICCS pages, and compared them with what an entry-level examiner can do today.",
+ steps:["Reviewed how the framework is built: work roles, categories, and task (T), knowledge (K) and skill (S) statements with their IDs.","Checked each candidate role against the official pages instead of assuming every investigation role is a forensics role.","Selected two core roles and one supporting role, and explained why two related roles were left out.","Grouped the statements by investigation stage, then built a role-to-statement matrix and a responsibilities table.","Wrote a competency gap analysis, with assumptions labelled, and answered the handbook’s four analysis questions."],
+ table:{head:["Work role","ID","Category","How it relates"],rows:[["Digital Forensics","<span style='white-space:nowrap'>PD-WRL-002</span>","Protection and Defense","Core: analyzes evidence from security incidents."],["Digital Evidence Analysis","<span style='white-space:nowrap'>IN-WRL-002</span>","Investigation","Core: collects, examines and preserves evidence for legal use."],["Incident Response","<span style='white-space:nowrap'>PD-WRL-003</span>","Protection and Defense","Supporting: responds to incidents and hands evidence to examiners."]]},
+ shows:["Digital Forensics sits under Protection and Defense, where evidence supports fixing weaknesses. Digital Evidence Analysis sits under Investigation, where evidence supports legal proceedings.","Evidence-integrity statements (S0589 preserving integrity, S0622 hash functions, K0802 chain of custody) appear in both core roles and are the most transferable entry-level skills.","Skills that need lab time include file-system analysis (S0860), memory analysis (S0599, S0624) and acquisition (S0935, S0936).","The main gaps are memory forensics, local legal admissibility rules, network traffic analysis and reporting for legal audiences.","Limitation: the skill statements for Incident Response were not retrieved in full."] },
+{ n:2, folder:"Activity-2-Forensics-Lab", title:"Disk and file-system forensics lab", focus:"Laboratory design and implementation",
+ sum:"A hands-on lab built around a synthetic evidence file, so no real person’s data is involved. The scenario follows the handbook example: a company suspects an employee copied confidential files to external storage before leaving. I examined the evidence in Autopsy 4.23.1 and wrote the steps so another student can repeat them.",
+ steps:["Prepared a synthetic text file, Company_Confidential.txt (210 bytes), in an Evidence folder.","Created the Autopsy case Employee_Data_Exfiltration and added two logical-file data sources, LogicalFileSet1 and LogicalFileSet2.","Opened the file contents and the File Metadata tab to record type, size, allocation status and timestamps.","Ran exact-match keyword searches for CONFIDENTIAL and Example Company.","Reviewed the File Types, MIME Type and Deleted Files views.","Calculated an independent SHA-256 hash with PowerShell Get-FileHash.","Wrote the verification, troubleshooting and peer-validation sections."],
+ table:{head:["Check","Observation"],rows:[["Data sources","2: LogicalFileSet1 holds a 0-byte file, LogicalFileSet2 holds the 210-byte file."],["Keyword hits","confidential 2, example company 1, three hits in total."],["File type view","Plain Text: 2 files by extension."],["MIME view","text/plain: 1 file, the 210-byte one."],["Deleted files","0 in both File System and All."],["Timestamps","Shown as 0000-00-00 00:00:00, so no timeline conclusions are drawn."],["Integrity","SHA-256 calculated independently with Get-FileHash."]]},
+ shows:["The evidence was examined, not edited, and its hash was recorded.","An empty result is reported as “not observed in this dataset”, not as proof that nothing happened.","Autopsy’s results were cross-checked with a second tool, which is a basic verification habit.","The observations are supported by Autopsy screenshots and the hash output."] },
+{ n:3, folder:"Activity-3-Incident-Investigation", title:"Advertising-screen incident investigation", focus:"Incident investigation",
+ sum:"A case study of a real public incident: on 29 October 2026 a digital billboard on the 26th of July Corridor in Giza showed explicit footage to motorists. The brief gave no date or technical detail, so I built the facts from sources and kept verified information, third-party claims, assumptions and missing evidence apart.",
+ steps:["Collected 14 public sources in English and Arabic, rated each one for reliability, saved each as a PDF and recorded its SHA-256 hash in a preservation log.","Sorted information into verified, reported by third parties, assumed and unavailable.","Classified the incident against the handbook’s categories.","Identified ten evidence sources, who holds them, and how each would be collected and preserved.","Wrote an acquisition plan, a chain-of-custody template and a timeline with a confidence rating for each event.","Analyzed five technical hypotheses and recommended nine security controls."],
+ table:{head:["Hypothesis","Status"],rows:[["H1 Platform compromise","Probable, not confirmed. The Interior Ministry says the international content platform’s website was breached."],["H2 Exposed LED-management software","Claimed by a hacking group, not verified."],["H3 Credential compromise","Possible, no case-specific evidence."],["H4 Insider or vendor misuse","No evidence."],["H5 Configuration error","Unlikely."]]},
+ shows:["Verified: the date, the Giza location, the explicit footage, the Ministry’s statement about the platform breach, and the operator’s report of unauthorized access.","Not established: the platform’s name, the number of screens, when the display started, and the technical root cause.","A hacking group claimed responsibility but gave no technical proof, so its claims were treated as low reliability.","The brief says 6th of October District. Reports place the screen on the 26th of July Corridor, which links Mohandessin with 6th of October City, and the report notes the difference.","The most urgent steps are preserving the platform’s logs and imaging the screen controller.","Limitation: public sources only. The footage was not archived or described."] },
+{ n:4, folder:"Activity-4-NIST-Sanitization", title:"Storage media sanitization", focus:"Secure data sanitization (NIST SP 800-88 Rev. 2)",
+ sum:"This activity applies NIST SP 800-88 Rev. 2 to a practical question: how do you make data on a storage device unrecoverable, and how do you show that it worked? The report reviews the standard, compares the three outcomes, and works through a decision process for an HDD, an SSD and a USB flash drive.",
+ status:"Status: the standards analysis, decision matrix and procedure are complete. The device-level execution record is a template that will be completed when an approved test run is performed.",
+ steps:["Reviewed NIST SP 800-88 Rev. 2, published on 26 September 2025. It supersedes Rev. 1 and puts more weight on an organizational sanitization program and on validating results.","Compared Clear, Purge and Destroy, including the limits and cautions of each.","Classified HDD, SSD and USB flash media by technology and interface. These are technology classes, not inspected devices.","Built a decision matrix covering sensitivity, reuse, manufacturer support and verification, and applied it to three scenarios.","Designed a controlled procedure for instructor-approved test media only, and explained why a virtual disk can teach the workflow but cannot prove that physical storage was sanitized.","Separated verification (did the process run as intended) from validation (is the result adequate for the data), and prepared a sanitization record template."],
+ table:{head:["Scenario","Sensitivity","Decision"],rows:[["A: HDD with routine internal files","Low to moderate","Clear, if an approved technique and verification are available."],["B: SSD with confidential records, to be reused","High","Purge with a supported device-level method or cryptographic erase, if all prerequisites are met."],["C: USB flash drive with sensitive data and no trustworthy sanitize support, to be retired","High","Destroy through an authorized process."]]},
+ shows:["Deleting files or formatting a drive is not secure sanitization.","A tool’s completion message is not proof that no data remains. Results are classified as successful, unsuccessful or inconclusive from the evidence.","Flash controllers use wear levelling and spare blocks, so an ordinary overwrite may not reach every physical location on an SSD or USB drive.","The report keeps a plan, a simulation, an executed operation and a verified outcome as separate things.","Only instructor-approved test media is used. Personal, university production or evidence-bearing devices are never sanitized."] }
+];
+
+const li = a => a.map(x => `<li>${x}</li>`).join('');
+const tbl = t => `<div class="scroll"><table><thead><tr>${t.head.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const html = ACTIVITIES.map(a => `
+<section class="blk" id="activity-${a.n}" aria-labelledby="h-${a.n}"><div class="wrap">
+<div class="side"><p class="no">Activity ${a.n}</p><h2 id="h-${a.n}">${a.title}</h2><p class="focus">${a.focus}</p></div>
+<div class="body">
+<p>${a.sum}</p>${a.status?`<p class="act-note">${a.status}</p>`:''}
+<h3>What I did</h3><ol>${li(a.steps)}</ol>
+<h3>Results</h3>${tbl(a.table)}
+<h3>What it shows</h3><ul class="pts">${li(a.shows)}</ul>
+<h3>Files</h3><ul class="files" id="files-${a.n}"><li>Loading files…</li></ul>
+<p class="act-note" id="note-${a.n}" hidden></p>
+</div></div></section>`).join('');
+document.getElementById('about').insertAdjacentHTML('afterend', html);
+
+function fileRow(href, name) {
+  const ext = (name.split('.').pop() || '').toLowerCase(), isPdf = ext === 'pdf';
+  const row = document.createElement('li'), badge = document.createElement('span'), a = document.createElement('a');
+  badge.className = 'ext' + (isPdf ? ' pdf' : ''); badge.textContent = ext.toUpperCase();
+  a.href = href; a.textContent = name;
+  if (isPdf) { a.target = '_blank'; a.rel = 'noopener'; } else a.setAttribute('download', '');
+  row.append(badge, a); return row;
+}
+function render(n, items, note) {
+  const ul = document.getElementById('files-' + n); ul.replaceChildren();
+  if (!items.length) { const r = document.createElement('li'); r.textContent = 'No files found in this folder yet.'; ul.append(r); }
+  else items.forEach(i => ul.append(fileRow(i.href, i.name)));
+  const p = document.getElementById('note-' + n);
+  if (note) { p.textContent = note; p.hidden = false; }
+}
+const FALLBACK = {1:["Activity1_NICE_Report.pdf","Activity1_NICE_Report.docx","Activity1_NICE_Presentation.pdf","Activity1_NICE_Presentation.pptx"],
+ 2:["Activity-2-Forensics-Lab-Report.pdf","Activity-2-Forensics-Lab-Report.docx"],
+ 3:["Activity_3_Final_Report_Ganah_Hassan_With_All_Hashes.pdf","Activity_3_Final_Report_Ganah_Hassan_With_All_Hashes.docx","Activity3_Incident_Presentation.pdf","Activity3_Incident_Presentation.pptx"],4:["Activity_4_NIST_Media_Sanitization_Ganah_Hassan.pdf"]};
+function showFallback() {
+  ACTIVITIES.forEach(a => render(a.n, FALLBACK[a.n].map(f => ({ href: encodeURI(a.folder + '/' + f), name: f })),
+    FALLBACK[a.n].length ? '' : 'Add this activity’s files to its folder and they will appear here.'));
+}
+(async function () {
+  const host = location.hostname;
+  if (!host.endsWith('.github.io')) { showFallback(); return; }
+  const owner = host.split('.')[0], repo = location.pathname.split('/')[1] || (owner + '.github.io');
+  const api = p => `https://api.github.com/repos/${owner}/${repo}/contents/${p}`;
+  try {
+    const root = await (await fetch(api(''))).json();
+    if (!Array.isArray(root)) throw new Error('listing failed');
+    const folders = {};
+    root.filter(e => e.type === 'dir').forEach(e => { const m = e.name.match(/^activity[\s_-]*(\d)/i); if (m) folders[m[1]] = e.name; });
+    await Promise.all(ACTIVITIES.map(async a => {
+      const dir = folders[a.n];
+      if (!dir) { render(a.n, [], 'No folder for this activity was found in the repository.'); return; }
+      const list = await (await fetch(api(encodeURIComponent(dir)))).json();
+      render(a.n, (Array.isArray(list) ? list : []).filter(f => f.type === 'file' && !f.name.startsWith('.'))
+        .sort((x, y) => x.name.localeCompare(y.name)).map(f => ({ href: encodeURI(f.path), name: f.name })), '');
+    }));
+  } catch (e) { showFallback(); }
+})();
+</script>
+</body>
+</html>
